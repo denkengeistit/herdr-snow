@@ -15,9 +15,9 @@ Or install by hand:
 ```sh
 git clone https://github.com/denkengeistit/herdr-snow /tmp/herdr-snow
 mkdir -p ~/.config/herdr-app/layouts ~/.config/herdr-app/themes ~/.config/herdr-app/mods
-cp /tmp/herdr-snow/layouts/* ~/.config/herdr-app/layouts/
-cp /tmp/herdr-snow/themes/* ~/.config/herdr-app/themes/
-cp -R /tmp/herdr-snow/mods/* ~/.config/herdr-app/mods/
+rsync -a /tmp/herdr-snow/layouts/ ~/.config/herdr-app/layouts/
+rsync -a /tmp/herdr-snow/themes/ ~/.config/herdr-app/themes/
+rsync -a /tmp/herdr-snow/mods/ ~/.config/herdr-app/mods/
 ```
 
 Merge `mods/snow/keys.json` into `~/.config/herdr-app/keys.json`, then switch:
