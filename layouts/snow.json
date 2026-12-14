@@ -1,0 +1,228 @@
+{
+  "id": "r5b7fb45aab8e74aba0ca914916649171",
+  "floating": [
+    {
+      "id": "assistant-float",
+      "content": {
+        "mod": "snow",
+        "props": {
+          "role": "assistant",
+          "float": true
+        }
+      },
+      "edge": "right",
+      "align": "center"
+    }
+  ],
+  "type": "row",
+  "children": [
+    {
+      "id": "root",
+      "type": "column",
+      "children": [
+        {
+          "id": "menubar",
+          "type": "block",
+          "content": {
+            "mod": "snow",
+            "props": {
+              "role": "menubar"
+            }
+          },
+          "size": {
+            "px": 26
+          },
+          "window_drag": true
+        },
+        {
+          "id": "body",
+          "type": "row",
+          "children": [
+            {
+              "id": "rail",
+              "type": "column",
+              "children": [
+                {
+                  "id": "spaces",
+                  "type": "block",
+                  "content": {
+                    "mod": "snow",
+                    "props": {
+                      "role": "spaces"
+                    }
+                  },
+                  "size": {
+                    "weight": 1
+                  }
+                }
+              ],
+              "size": {
+                "px": 90
+              },
+              "min": 68,
+              "max": 130
+            },
+            {
+              "id": "work",
+              "type": "column",
+              "children": [
+                {
+                  "id": "finder",
+                  "type": "block",
+                  "content": {
+                    "mod": "snow",
+                    "props": {
+                      "role": "finder"
+                    }
+                  },
+                  "size": {
+                    "px": 30
+                  },
+                  "window_drag": true
+                },
+                {
+                  "id": "desk",
+                  "type": "row",
+                  "children": [
+                    {
+                      "id": "panes",
+                      "type": "block",
+                      "content": {
+                        "tab": "active",
+                        "pane": {
+                          "header": {
+                            "content": {
+                              "mod": "snow",
+                              "props": {
+                                "role": "pane"
+                              }
+                            },
+                            "reveal": "always",
+                            "height": 26,
+                            "position": "top"
+                          },
+                          "background": "#ffffff",
+                          "border": {
+                            "width": 1,
+                            "color": "#a9b0ba"
+                          },
+                          "focus": {
+                            "width": 1,
+                            "color": "#5b9bd5"
+                          },
+                          "radius": 0,
+                          "gap": 5,
+                          "lone": true
+                        }
+                      }
+                    },
+                    {
+                      "id": "search-panel",
+                      "type": "column",
+                      "children": [
+                        {
+                          "id": "search-body",
+                          "type": "stack",
+                          "children": [
+                            {
+                              "id": "search-app",
+                              "type": "block",
+                              "content": {
+                                "mod": "project-search"
+                              }
+                            }
+                          ],
+                          "active": "search-app"
+                        }
+                      ],
+                      "size": {
+                        "px": 340
+                      },
+                      "min": 260,
+                      "max": 560,
+                      "hidden": true
+                    }
+                  ],
+                  "divider": {
+                    "width": 1,
+                    "color": "#c4c9d1"
+                  },
+                  "resizable": true
+                },
+                {
+                  "id": "search-keys",
+                  "type": "block",
+                  "content": {
+                    "mod": "project-search",
+                    "props": {
+                      "keys": true,
+                      "show": {
+                        "stack": "search-body",
+                        "child": "search-app",
+                        "panel": "search-panel"
+                      }
+                    }
+                  },
+                  "size": {
+                    "px": 0
+                  }
+                }
+              ],
+              "padding": [
+                12,
+                12
+              ]
+            }
+          ],
+          "resizable": false
+        },
+        {
+          "id": "dock",
+          "type": "block",
+          "content": {
+            "mod": "snow",
+            "props": {
+              "role": "dock"
+            }
+          },
+          "size": {
+            "px": 74
+          }
+        }
+      ],
+      "title": "Snow",
+      "background": {
+        "image": "mods/snow/img/desktop.png",
+        "fit": "cover"
+      },
+      "theme": "snow",
+      "colors": {
+        "accent": "#3b7dd8",
+        "background": "#ffffff",
+        "border": "#b9bfc8",
+        "foreground": "#1d1d1f"
+      },
+      "font": "Menlo",
+      "font_size": 12,
+      "ui_font": "Lucida Grande",
+      "terminal_padding": [
+        7,
+        10
+      ],
+      "preview": "layouts/snow.svg"
+    }
+  ],
+  "theme": "snow",
+  "titlebar": "none",
+  "traffic_lights": [
+    14,
+    7
+  ],
+  "divider": {
+    "width": 1,
+    "color": "border"
+  },
+  "link_handlers": [
+    "editor-links"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "place": "none",
+  "title": "Snow",
+  "palette": [
+    { "title": "Ask Snow…", "command": "snow.assistant", "group": "Snow", "words": "ai assistant chat ask mac control" },
+    { "title": "Launchpad", "command": "snow.launchpad", "group": "Snow", "words": "apps applications launch" },
+    { "title": "TUI Store", "command": "snow.store", "group": "Snow", "words": "install brew terminal tools btop lazygit" },
+    { "title": "Control Center", "command": "snow.control", "group": "Snow", "words": "wifi bluetooth volume screenshot lock system" },
+    { "title": "Focus Mode", "command": "snow.focus", "group": "Snow", "words": "zen distraction free hide sidebar dock" },
+    { "title": "Snow Settings…", "command": "snow.settings", "group": "Snow", "words": "preferences tray desktop appearance" },
+    { "title": "Run…", "command": "snow.run", "group": "Snow", "words": "shell command terminal" }
+  ]
+}

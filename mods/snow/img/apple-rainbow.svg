@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="28" viewBox="0 0 24 28">
+  <defs>
+    <clipPath id="apple">
+      <path d="M12 8.6c-2.4-1.6-5.3-1-6.9 1C3.4 12 4 15.8 5.4 18.6c1 2 2.5 4 4.4 4 1 0 1.6-.5 2.2-.5s1.2.5 2.2.5c1.9 0 3.4-2 4.4-4 1.4-2.8 2-6.6.3-9-1.6-2-4.5-2.6-6.9-1z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#apple)">
+    <rect x="0" y="7" width="24" height="3" fill="#61bb46"/>
+    <rect x="0" y="10" width="24" height="3" fill="#fdb827"/>
+    <rect x="0" y="13" width="24" height="3" fill="#f5821f"/>
+    <rect x="0" y="16" width="24" height="3" fill="#e03a3e"/>
+    <rect x="0" y="19" width="24" height="3" fill="#963d97"/>
+    <rect x="0" y="22" width="24" height="3" fill="#009ddc"/>
+  </g>
+  <path d="M12.7 7.4c.2-2 1.7-3.7 3.7-3.9.2 2.1-1.6 3.9-3.7 3.9z" fill="#61bb46"/>
+</svg>

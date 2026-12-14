@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Spotlight",
+  "overlay": { "kind": "popup", "width": 620, "height": 0.55 },
+  "palette": [
+    { "title": "Spotlight Search…", "command": "mod.open", "args": { "name": "spotlight" }, "group": "Snow", "words": "search find command bar math calc" }
+  ]
+}

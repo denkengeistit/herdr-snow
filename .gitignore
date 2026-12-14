@@ -1,0 +1,4 @@
+gpui-kit.d.ts
+jsconfig.json
+*.test.mjs
+.DS_Store

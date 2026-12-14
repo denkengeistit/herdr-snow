@@ -1,0 +1,20 @@
+Snow
+Copyright 2026 denkengeistit
+
+The Snow layout, its mods and their original assets are licensed under the
+Apache License 2.0 (see LICENSE).
+
+This package also contains third-party work, kept under its own license:
+
+- mods/file-explorer is derived from Herdr's `files` mod
+  (Apache-2.0, Copyright Herdr).
+- mods/file-explorer/icons is Material Icon Theme
+  (MIT, Copyright 2025 Material Extensions); see
+  mods/file-explorer/icons/LICENSE.
+- mods/quick-actions is by Douglas Cunha
+  (MIT, Copyright 2026 Douglas Cunha); see mods/quick-actions/LICENSE.
+- mods/file-editor/shortcut.js is copied from Herdr's `sheet-side` menus.js
+  (Apache-2.0, Copyright Herdr).
+
+The names Mac OS X, Snow Leopard, Aqua, Finder and macOS belong to Apple Inc.
+This is an unaffiliated fan layout, not an Apple product.
